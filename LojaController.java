@@ -1,4 +1,4 @@
-package com.example.Loja.Controller;
+package com.Loja.Controller;
 
 	import org.springframework.web.bind.annotation.GetMapping;
 	import org.springframework.web.bind.annotation.RestController;
@@ -21,4 +21,5 @@ package com.example.Loja.Controller;
 	        return "você acessou o setor de estoque!";
 	    }
 	}
+
 
